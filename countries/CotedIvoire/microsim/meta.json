@@ -1,0 +1,17 @@
+{
+    "survey": "EHCVM 2018/19",
+    "currency": "XOF",
+    "tier": "persons",
+    "mincer_sigma": 0.7790909466543764,
+    "notes": [
+        "Persons tier: EHCVM 2018/19 harmonised files (ehcvm_welfare, ehcvm_conso, ehcvm_individu); poverty line zref (national); occupation from activity status (7 days / 12 months), socio-professional category (csp 1-6 = wage employee) and branch (agriculture/livestock/fishing = farmer); wages = annual main-job wage (salaire).",
+        "SDGSIM micro database - CotedIvoire, EHCVM 2018/19 (2026-12-07T12:27:44.216)",
+        "households 12992, resident persons 60384",
+        "Mincer regression: 4251 wage earners with a reported wage, R2 = 0.414, sigma = 0.779"
+    ],
+    "built": "2026-12-07T12:27:54.378",
+    "headcount": 39.448003124556145,
+    "welfare_unit": "FCFA per person per year (spatially and temporally deflated, pcexp)",
+    "mincer_r2": 0.41414129295184166,
+    "survey_year": 2018
+}

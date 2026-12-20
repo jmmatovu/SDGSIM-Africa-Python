@@ -1,0 +1,253 @@
+[
+ {
+  "name": "base",
+  "description": "business as usual",
+  "active": true,
+  "shocks": []
+ },
+ {
+  "name": "agr-tfp",
+  "active": false,
+  "description": "example: Agricultural TFP growth +1 percentage point a year from 2025",
+  "shocks": [
+   {
+    "param": "tfp",
+    "items": [
+     "a-vegf",
+     "a-ocrp",
+     "a-lvst",
+     "a-frst",
+     "a-fish"
+    ],
+    "mode": "add",
+    "value": 1,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ },
+ {
+  "name": "health+",
+  "active": false,
+  "description": "example: Government health spending +50% (share of GDP) from 2025",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-healthg"
+    ],
+    "mode": "pct",
+    "value": 50,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ },
+ {
+  "name": "edu+",
+  "active": false,
+  "description": "example: Government education spending +30% (share of GDP) from 2025",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-edupg",
+     "c-edusg",
+     "c-edutg"
+    ],
+    "mode": "pct",
+    "value": 30,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ },
+ {
+  "name": "wash+",
+  "active": false,
+  "description": "example: Water and sanitation spending and investment doubled (share of GDP) from 2025",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-infwat",
+     "f-capinfwat"
+    ],
+    "mode": "pct",
+    "value": 100,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ },
+ {
+  "name": "infra+",
+  "active": false,
+  "description": "example: Public investment in transport infrastructure +50% (share of GDP) from 2025",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "f-capinftrns"
+    ],
+    "mode": "pct",
+    "value": 50,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ },
+ {
+  "name": "tariff-cut",
+  "active": false,
+  "description": "example: All import tariff rates halved from 2025",
+  "shocks": [
+   {
+    "param": "taxrate",
+    "items": [
+     "tax-imp"
+    ],
+    "mode": "pct",
+    "value": -50,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ },
+ {
+  "name": "grant-cut",
+  "active": false,
+  "description": "example: Foreign grants to government -50% (share of GDP) from 2025",
+  "shocks": [
+   {
+    "param": "aid_gdp",
+    "items": [],
+    "mode": "pct",
+    "value": -50,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ },
+ {
+  "name": "fuel-price",
+  "active": false,
+  "description": "example: World price of imported petroleum products +30% from 2025 (permanent)",
+  "shocks": [
+   {
+    "param": "pwm",
+    "items": [
+     "c-petr"
+    ],
+    "mode": "pct",
+    "value": 30,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ },
+ {
+  "name": "fuel-spike",
+  "active": false,
+  "description": "example: Temporary oil price spike: petroleum import price +40% in 2025, +25% in 2026, +10% in 2027 (sizes by year)",
+  "shocks": [
+   {
+    "param": "pwm",
+    "items": [
+     "c-petr"
+    ],
+    "mode": "pct",
+    "value": 40,
+    "from": 2025,
+    "to": 2027,
+    "profile": {
+     "2025": 40,
+     "2026": 25,
+     "2027": 10
+    }
+   }
+  ]
+ },
+ {
+  "name": "crop-boom",
+  "active": false,
+  "description": "example: World export price of other crops (coffee, tea, cocoa, cotton, ...) +25% from 2025",
+  "shocks": [
+   {
+    "param": "pwe",
+    "items": [
+     "c-ocrp"
+    ],
+    "mode": "pct",
+    "value": 25,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ },
+ {
+  "name": "health-debt",
+  "active": false,
+  "description": "example: Health spending +50% from 2025 financed by foreign borrowing (government closure 5)",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-healthg"
+    ],
+    "mode": "pct",
+    "value": 50,
+    "from": 2025,
+    "to": null
+   },
+   {
+    "param": "govclos",
+    "items": [],
+    "mode": "abs",
+    "value": 5,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ },
+ {
+  "name": "sdg-package",
+  "active": false,
+  "description": "example: Health +50%, education +30% and water and sanitation x2 from 2025, combined",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-healthg"
+    ],
+    "mode": "pct",
+    "value": 50,
+    "from": 2025,
+    "to": null
+   },
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-edupg",
+     "c-edusg",
+     "c-edutg"
+    ],
+    "mode": "pct",
+    "value": 30,
+    "from": 2025,
+    "to": null
+   },
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-infwat",
+     "f-capinfwat"
+    ],
+    "mode": "pct",
+    "value": 100,
+    "from": 2025,
+    "to": null
+   }
+  ]
+ }
+]

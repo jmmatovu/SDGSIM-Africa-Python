@@ -1,0 +1,5 @@
+SDGSIM micro database - Tanzania, NPS Wave 4 2014/15 consumption aggregate (households tier; 2026-12-07T12:28:10.198)
+households 3352; poverty line 33307.4 reproduces the survey headcount on the welfare measure
+poverty headcount at the poverty line: 23.56% (rural 30.77%, urban 6.25%)
+households 3352, population represented 48.10 million
+budget shares (weighted): food 56.8%, hlthedu 10.8%, housing 10.5%, durables 1.2%, other 20.8%

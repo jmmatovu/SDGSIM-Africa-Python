@@ -1,0 +1,3 @@
+area,households,population,hhsize,poverty_p0,gini,pc_consumption_usd,frisch,obs
+rural,771029,4622024,5.99,0.7387,0.2626,315.9,-4.534,3432
+urban,639796,3575834,5.59,0.3482,0.3395,604.2,-3.59,3378

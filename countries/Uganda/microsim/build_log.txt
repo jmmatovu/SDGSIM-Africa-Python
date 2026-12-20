@@ -1,0 +1,6 @@
+SDGSIM micro database - Uganda, UNPS 2019/20 micro database of the Excel version (F:\CGE-MAMS\SDGSIM\SDGSIM-Excel\microsim\data\microbase)
+households 3074, persons 16048 (income by source and Mincer wages as built by build_microbase.py)
+labour types f-lab-{r,u}{n,p} -> f-labn, {s} -> f-labs, {t} -> f-labt; 29 commodity budget shares -> 5 groups
+poverty headcount at the poverty line: 15.45% (rural 18.72%, urban 6.59%)
+households 3074, population represented 38.11 million
+budget shares (weighted): food 50.7%, hlthedu 10.3%, housing 18.6%, durables 1.7%, other 18.8%

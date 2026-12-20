@@ -1,0 +1,270 @@
+[
+ {
+  "name": "agr-tfp",
+  "group": "Real sector",
+  "description": "Agricultural TFP growth +1 percentage point a year from 2025",
+  "shocks": [
+   {
+    "param": "tfp",
+    "items": [
+     "a-cere",
+     "a-vegf",
+     "a-ocrp",
+     "a-lvst",
+     "a-frst",
+     "a-fish",
+     "a-bean",
+     "a-cass",
+     "a-catt",
+     "a-expc",
+     "a-fore",
+     "a-frui",
+     "a-ipot",
+     "a-maiz",
+     "a-mato",
+     "a-ocer",
+     "a-oils",
+     "a-poul",
+     "a-rice",
+     "a-spot",
+     "a-vege"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "add",
+    "value": 1
+   }
+  ]
+ },
+ {
+  "name": "health+",
+  "group": "Social - health",
+  "description": "Government health spending +50% (share of GDP) from 2025",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-healthg"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": 50
+   }
+  ]
+ },
+ {
+  "name": "edu+",
+  "group": "Social - education",
+  "description": "Government education spending +30% (share of GDP) from 2025",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-edupg",
+     "c-edusg",
+     "c-edutg"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": 30
+   }
+  ]
+ },
+ {
+  "name": "wash+",
+  "group": "Social - WASH",
+  "description": "Water and sanitation spending and investment doubled (share of GDP) from 2025",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-infwat",
+     "f-capinfwat"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": 100
+   }
+  ]
+ },
+ {
+  "name": "infra+",
+  "group": "Fiscal - spending",
+  "description": "Public investment in transport infrastructure +50% (share of GDP) from 2025",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "f-capinftrns"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": 50
+   }
+  ]
+ },
+ {
+  "name": "tariff-cut",
+  "group": "Fiscal - taxes",
+  "description": "All import tariff rates halved from 2025",
+  "shocks": [
+   {
+    "param": "taxrate",
+    "items": [
+     "tax-imp"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": -50,
+    "excel_items": "ALL"
+   }
+  ]
+ },
+ {
+  "name": "grant-cut",
+  "group": "External",
+  "description": "Foreign grants to government -50% (share of GDP) from 2025",
+  "shocks": [
+   {
+    "param": "aid_gdp",
+    "items": [],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": -50,
+    "excel_items": [
+     "trgovrow"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fuel-price",
+  "group": "External",
+  "description": "World price of imported petroleum products +30% from 2025 (permanent)",
+  "shocks": [
+   {
+    "param": "pwm",
+    "items": [
+     "c-petr",
+     "c-fuel"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": 30
+   }
+  ]
+ },
+ {
+  "name": "fuel-spike",
+  "group": "External",
+  "description": "Temporary oil price spike: petroleum import price +40% in 2025, +25% in 2026, +10% in 2027 (sizes by year)",
+  "shocks": [
+   {
+    "param": "pwm",
+    "items": [
+     "c-petr",
+     "c-fuel"
+    ],
+    "from": 2025,
+    "to": 2027,
+    "mode": "pct",
+    "value": 40,
+    "profile": {
+     "2025": 40,
+     "2026": 25,
+     "2027": 10
+    }
+   }
+  ]
+ },
+ {
+  "name": "crop-boom",
+  "group": "External",
+  "description": "World export price of other crops (coffee, tea, cocoa, cotton, ...) +25% from 2025",
+  "shocks": [
+   {
+    "param": "pwe",
+    "items": [
+     "c-ocrp",
+     "c-expc"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": 25
+   }
+  ]
+ },
+ {
+  "name": "health-debt",
+  "group": "Fiscal - financing",
+  "description": "Health spending +50% from 2025 financed by foreign borrowing (government closure 5)",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-healthg"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": 50
+   },
+   {
+    "param": "govclos",
+    "items": [],
+    "from": 2025,
+    "to": null,
+    "mode": "abs",
+    "value": 5
+   }
+  ]
+ },
+ {
+  "name": "sdg-package",
+  "group": "Social - combined",
+  "description": "Health +50%, education +30% and water and sanitation x2 from 2025, combined",
+  "shocks": [
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-healthg"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": 50
+   },
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-edupg",
+     "c-edusg",
+     "c-edutg"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": 30
+   },
+   {
+    "param": "govspnd_gdp",
+    "items": [
+     "c-infwat",
+     "f-capinfwat"
+    ],
+    "from": 2025,
+    "to": null,
+    "mode": "pct",
+    "value": 100
+   }
+  ]
+ }
+]

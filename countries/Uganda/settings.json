@@ -1,0 +1,20 @@
+{
+ "final_year": 2040,
+ "rep_first": 2022,
+ "rep_last": 2040,
+ "pov_years": [
+  2017,
+  2030,
+  2040
+ ],
+ "microsim_after_run": true,
+ "microsim": {
+  "iterations": 5,
+  "seed": 20240101,
+  "occupational_choice": true,
+  "wage_recalibration": true,
+  "price_effects": true,
+  "macro_consistency": true,
+  "years": "default"
+ }
+}

@@ -1,0 +1,5 @@
+SDGSIM micro database - Malawi, IHS4 2016/17 consumption aggregate (households tier; 2026-12-07T12:28:13.500)
+households 12447; poverty line 137420.8 reproduces the survey headcount on the welfare measure
+poverty headcount at the poverty line: 51.53% (rural 59.45%, urban 17.69%)
+households 12447, population represented 16.31 million
+budget shares (weighted): food 54.6%, hlthedu 4.5%, housing 14.6%, durables 12.1%, other 14.2%

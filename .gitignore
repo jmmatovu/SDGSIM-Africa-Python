@@ -1,0 +1,23 @@
+# ---- generated output (recreated when the model is run)
+work/
+results/
+backups/
+save/
+backup-before-hhdsurvey/
+*.lst
+*.g00
+*.log
+defaults.gdx
+reference/gams-mod.gdx
+__pycache__/
+*.pyc
+*.zip
+~$*
+# ---- licensed data, not redistributable
+# household survey microdata (record level)
+households.csv
+persons.csv
+# raw GTAP database (GTAP-SAM of all regions)
+gsam.parquet
+gsam.rds
+data/gtap/GSAM.csv

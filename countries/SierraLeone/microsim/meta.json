@@ -1,0 +1,17 @@
+{
+    "survey": "SLIHS 2018",
+    "currency": "SLL",
+    "tier": "persons",
+    "mincer_sigma": 1.269858613539833,
+    "notes": [
+        "Persons tier: SLIHS 2018 (consexp aggregate, individual file: education b8, labour h4/h13b/h15, cash and in-kind pay h22-h23); poverty line reproduces poor_abs (absolute poverty).",
+        "SDGSIM micro database - Sierra Leone, SLIHS 2018 (F:\\CGE-MAMS\\SDGSIM\\SDGSIM-SierraLeone\\data\\survey\\SLIHS2018)",
+        "households 6810, persons 40462; 73 wages recorded in Leones rescaled to thousand Leones",
+        "Mincer regression: 1828 wage earners with a reported wage, R2 = 0.107, sigma = 1.270"
+    ],
+    "built": "2026-12-07T12:29:26.222",
+    "headcount": 56.84009655439648,
+    "welfare_unit": "thousand Leones per adult equivalent per year (welfare, deflated)",
+    "mincer_r2": 0.10748853173726014,
+    "survey_year": 2018
+}

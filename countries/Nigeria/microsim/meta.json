@@ -1,0 +1,14 @@
+{
+    "survey": "NLSS 2018/19",
+    "tier": "households",
+    "notes": [
+        "Households tier: NLSS 2018/19 consumption aggregate and budget shares (builder/surveys.jl); no person-level labour data, so incomes follow the CGE per-capita income of rural / urban households (no occupational choice).",
+        "SDGSIM micro database - Nigeria, NLSS 2018/19 consumption aggregate (households tier; 2026-12-07T12:28:13.041)",
+        "households 22110; poverty line 137429.1 reproduces the survey headcount on the welfare measure",
+        "poverty headcount at the poverty line: 40.53% (rural 52.35%, urban 18.97%)"
+    ],
+    "built": "2026-12-07T12:28:13.169",
+    "headcount": 40.53016198966132,
+    "welfare_unit": "local currency per person per year (survey welfare measure)",
+    "survey_year": 2018
+}

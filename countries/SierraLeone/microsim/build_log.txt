@@ -1,0 +1,12 @@
+SDGSIM micro database - Sierra Leone, SLIHS 2018 (F:\CGE-MAMS\SDGSIM\SDGSIM-SierraLeone\data\survey\SLIHS2018)
+households 6810, persons 40462; 73 wages recorded in Leones rescaled to thousand Leones
+Mincer regression: 1828 wage earners with a reported wage, R2 = 0.107, sigma = 1.270
+wage employees: 1994 (wage imputed for 166)
+income composition (weighted): wage_inc 16.5%, farm_inc 25.2%, se_inc 33.7%, other_inc 24.6%
+working-age persons by labour type x occupation (weighted, '000; 1 wage, 2 self-employed, 3 farmer, 4 not working):
+  f-labn: 1: 167  2: 651  3: 1545  4: 945
+  f-labs: 1: 135  2: 233  3: 123  4: 599
+  f-labt: 1: 100  2: 25  3: 10  4: 52
+poverty headcount at the poverty line: 56.84% (rural 73.87%, urban 34.82%)
+households 6810, population represented 8.20 million
+budget shares (weighted): food 46.6%, hlthedu 12.2%, housing 6.9%, durables 3.0%, other 31.4%

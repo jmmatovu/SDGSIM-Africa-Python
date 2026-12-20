@@ -1,0 +1,8 @@
+# SDGSIM (Python) - tested with Python 3.12
+numpy>=2.0        # tested 2.5.1
+scipy>=1.12       # tested 1.18.0 (sparse LU: scipy.sparse.linalg.splu)
+pandas>=2.0       # tested 3.0.5
+openpyxl>=3.1     # tested 3.1.5 (workbooks)
+dash>=2.17        # tested 4.5.2 (SDGSIM Studio)
+plotly>=5.0       # tested 6.9.0
+pyarrow>=14       # tested 25.0.0 (builder only: GTAP SAM cache)

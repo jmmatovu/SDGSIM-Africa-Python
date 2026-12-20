@@ -1,0 +1,16 @@
+{
+    "survey": "UNPS 2019/20",
+    "currency": "UGX",
+    "tier": "persons",
+    "mincer_sigma": 0.9234015119747282,
+    "notes": [
+        "Persons tier: UNPS 2019/20 micro database of the SDGSIM Excel version (build_microbase.py: official welfare and poverty line, occupations, Mincer wages, income by source).",
+        "SDGSIM micro database - Uganda, UNPS 2019/20 micro database of the Excel version (F:\\CGE-MAMS\\SDGSIM\\SDGSIM-Excel\\microsim\\data\\microbase)",
+        "households 3074, persons 16048 (income by source and Mincer wages as built by build_microbase.py)",
+        "labour types f-lab-{r,u}{n,p} -> f-labn, {s} -> f-labs, {t} -> f-labt; 29 commodity budget shares -> 5 groups"
+    ],
+    "built": "2026-12-07T12:28:06.685",
+    "headcount": 15.4527243841857,
+    "welfare_unit": "UGX per adult equivalent per month (2009/10 prices)",
+    "survey_year": 2019
+}

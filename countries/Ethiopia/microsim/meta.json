@@ -1,0 +1,14 @@
+{
+    "survey": "ESS Wave 4 2018/19",
+    "tier": "households",
+    "notes": [
+        "Households tier: ESS Wave 4 2018/19 consumption aggregate and budget shares (builder/surveys.jl); no person-level labour data, so incomes follow the CGE per-capita income of rural / urban households (no occupational choice).",
+        "SDGSIM micro database - Ethiopia, ESS Wave 4 2018/19 consumption aggregate (households tier; 2026-12-07T12:28:12.539)",
+        "households 6770; poverty line 8150.9 reproduces the survey headcount on the welfare measure",
+        "poverty headcount at the poverty line: 43.05% (rural 51.87%, urban 18.47%)"
+    ],
+    "built": "2026-12-07T12:28:12.584",
+    "headcount": 43.05149537506972,
+    "welfare_unit": "local currency per person per year (survey welfare measure)",
+    "survey_year": 2018
+}

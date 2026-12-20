@@ -1,0 +1,12 @@
+SDGSIM micro database - CotedIvoire, EHCVM 2018/19 (2026-12-07T12:27:44.216)
+households 12992, resident persons 60384
+Mincer regression: 4251 wage earners with a reported wage, R2 = 0.414, sigma = 0.779
+wage employees: 4708 (wage imputed for 457)
+income composition (weighted): wage_inc 28.6%, farm_inc 20.8%, se_inc 27.4%, other_inc 23.1%
+working-age persons by labour type x occupation (weighted, '000; 1 wage, 2 self-employed, 3 farmer, 4 not working):
+  f-labn: 1: 1406  2: 2213  3: 3597  4: 2075
+  f-labs: 1: 833  2: 600  3: 438  4: 1682
+  f-labt: 1: 488  2: 108  3: 21  4: 324
+poverty headcount at the poverty line: 39.45% (rural 54.66%, urban 24.67%)
+households 12992, population represented 25.51 million
+budget shares (weighted): food 51.8%, hlthedu 5.8%, housing 14.8%, durables 4.8%, other 22.8%

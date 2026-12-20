@@ -1,0 +1,94 @@
+﻿target,value,year,unit,source,indicator_code,dimension,alternatives (latest)
+GER pre-primary,25.0021991729736,2021,% gross,WDI,SE.PRE.ENRR,total,
+GER primary,161.0844999,2025,%,UIS,GER.1,level primary,WDI SE.PRM.ENRR 2024: 162.1
+GER lower secondary,110.2033,2025,%,UIS,GER.2,level lower secondary,WDI SE.SEC.ENRR.LO 2019: 80.85
+GER upper secondary,93.15784,2023,%,UIS,GER.3,level upper secondary,WDI SE.SEC.ENRR.UP 2017: 27.82
+GER secondary (all),100.21789,2023,%,UIS,GER.2T3,level secondary,WDI SE.SEC.ENRR 2023: 86.91
+GER tertiary,8.560818474,2025,%,UIS,GER.5T8,level tertiary,WDI SE.TER.ENRR 2002: 1.988
+NER (total net) primary,97.36761,2023,%,UIS,NERT.1.CP,level primary,WDI SE.PRM.TENR 2016: 98.97; WDI SE.PRM.NENR 2016: 98.11
+NER (total net) lower secondary,95.08757964,2025,%,UIS,NERT.2.CP,level lower secondary,
+NER (total net) upper secondary,69.19068549,2025,%,UIS,NERT.3.CP,level upper secondary,
+NER secondary (all),41.76675,2018,% net,WDI,SE.SEC.NENR,total,
+Net attendance primary (DHS),86.8,2019,%,DHS,ED_NARP_B_BTH,total (SL2019DHS),
+Net attendance secondary (DHS),45.1,2019,%,DHS,ED_NARS_B_BTH,total (SL2019DHS),
+Gross intake ratio grade 1 primary,171.84957,2018,% of relevant age group,WDI,SE.PRM.GINT.ZS,total,
+Gross intake ratio last grade primary,98.0800917,2025,%,UIS,AIR.1.GLAST,level primary,WDI SE.PRM.CMPT.ZS 2024: 99.2
+Completion rate primary (household survey),74.98533630371094,2025,%,UIS,CR.1,level primary,
+Completion rate lower secondary (household survey),60.61017990112305,2025,%,UIS,CR.2,level lower secondary,
+Completion rate upper secondary (household survey),31.82047080993652,2025,%,UIS,CR.3,level upper secondary,
+"Primary completion (WDI, gross intake last grade)",99.2019664463165,2024,% of relevant age group,WDI,SE.PRM.CMPT.ZS,total,
+Lower secondary completion (WDI),57.0593414306641,2021,% of relevant age group,WDI,SE.SEC.CMPT.LO.ZS,total,
+Transition rate primary->secondary,90.46347,2017,%,WDI,SE.SEC.PROG.ZS,total,
+Repetition rate primary,5.894774815,2024,%,UIS,REPR.1.CP,level primary,WDI SE.PRM.REPT.ZS 2018: 1.482
+Repetition rate lower secondary,2.447039021,2024,%,UIS,REPR.2.CP,level lower secondary,
+Survival rate to last grade primary,39.90512,2019,%,UIS,SR.1.GLAST.CP,level primary,WDI SE.PRM.PRSL.ZS 2019: 39.91
+Out-of-school rate primary,0.888260006904602,2015,%,UIS,ROFST.1.CP,level primary,UIS ROFST.H.1 2025: 12.18
+Official entrance age primary,6.0,2025,years,UIS,299905,level primary,WDI SE.PRM.AGES 2025: 6
+Duration primary (years),6.0,2025,years,UIS,299932,level primary,WDI SE.PRM.DURS 2025: 6
+Official entrance age lower secondary,12.0,2025,years,UIS,999975,level lower secondary,WDI SE.SEC.AGES 2025: 12
+Duration lower secondary (years),3.0,2025,years,UIS,999976,level lower secondary,
+Official entrance age upper secondary,15.0,2025,years,UIS,999977,level upper secondary,
+Duration upper secondary (years),3.0,2025,years,UIS,999978,level upper secondary,
+Duration secondary (years),6.0,2025,years,UIS,THDUR.2T3,level secondary,WDI SE.SEC.DURS 2025: 7
+Pupil-teacher ratio primary,44.20321301,2025,,UIS,PTRHC.1,level primary,WDI SE.PRM.ENRL.TC.ZS 2018: 27.52
+Infant mortality rate,54.6,2024,"per 1,000 live births",WDI,SP.DYN.IMRT.IN,total,WHO-GHO MDG_0000000001 2024: 54.6; DHS CM_ECMR_C_IMR 2019: 77
+Under-5 mortality rate,90.5,2024,"per 1,000 live births",WDI,SH.DYN.MORT,total,WHO-GHO MDG_0000000007 2024: 90.5; DHS CM_ECMR_C_U5M 2019: 124
+Neonatal mortality rate,28.3,2024,"per 1,000 live births",WDI,SH.DYN.NMRT,total,WHO-GHO WHOSIS_000003 2024: 28.26; DHS CM_ECMR_C_NNR 2019: 30
+Maternal mortality ratio,354.0,2023,"modeled estimate, per 100,000 live births",WDI,SH.STA.MMRT,total,WHO-GHO MDG_0000000026 2023: 353.6; DHS MM_MMRO_W_MMR 2019: 717
+Skilled birth attendance,86.9,2019,% of total,WDI,SH.STA.BRTC.ZS,total,WHO-GHO MDG_0000000025 2019: 86.9; DHS RH_DELA_C_SKP 2019: 88.6
+DPT3 immunization,91.0,2024,% of children ages 12-23 months,WDI,SH.IMM.IDPT,total,WHO-GHO WHS4_100 2025: 91; DHS CH_VACC_C_DP3 2019: 78.1
+Measles immunization,90.0,2024,% of children ages 12-23 months,WDI,SH.IMM.MEAS,total,
+Stunting (<5),26.3,2021,% of children under 5,WDI,SH.STA.STNT.ZS,total,DHS CN_NUTS_C_HA2 2019: 29.5
+Life expectancy at birth,61.964,2024,years,WDI,SP.DYN.LE00.IN,total,
+Total fertility rate,3.703,2024,births per woman,WDI,SP.DYN.TFRT.IN,total,
+Basic drinking water - total,68.0790238061869,2024,% of population,WDI,SH.H2O.BASW.ZS,total,JMP JMP_DRINKING_WATER_AT_LEAST_BASIC_IMPROVED_WITHIN_30_MINS 2024: 68.1
+Basic drinking water - urban,81.7072911369416,2024,% of urban population,WDI,SH.H2O.BASW.UR.ZS,urban,JMP JMP_DRINKING_WATER_AT_LEAST_BASIC_IMPROVED_WITHIN_30_MINS 2024: 81.7
+Basic drinking water - rural,57.0277902928783,2024,% of rural population,WDI,SH.H2O.BASW.RU.ZS,rural,JMP JMP_DRINKING_WATER_AT_LEAST_BASIC_IMPROVED_WITHIN_30_MINS 2024: 57
+Basic sanitation - total,24.9136362418086,2024,% of population,WDI,SH.STA.BASS.ZS,total,JMP JMP_SANITATION_AT_LEAST_BASIC_IMPROVED_AND_NOT_SHARED 2024: 24.9
+Basic sanitation - urban,36.7339897534179,2024,% of urban population,WDI,SH.STA.BASS.UR.ZS,urban,JMP JMP_SANITATION_AT_LEAST_BASIC_IMPROVED_AND_NOT_SHARED 2024: 36.7
+Basic sanitation - rural,15.3284493386069,2024,% of rural population,WDI,SH.STA.BASS.RU.ZS,rural,JMP JMP_SANITATION_AT_LEAST_BASIC_IMPROVED_AND_NOT_SHARED 2024: 15.3
+Open defecation - total,15.3479810766351,2024,% of population,WDI,SH.STA.ODFC.ZS,total,JMP JMP_SANITATION_OPEN_DEFECATION 2024: 15.3
+Open defecation - urban,3.65806813845114,2024,% of urban population,WDI,SH.STA.ODFC.UR.ZS,urban,JMP JMP_SANITATION_OPEN_DEFECATION 2024: 3.7
+Open defecation - rural,24.8273932611204,2024,% of rural population,WDI,SH.STA.ODFC.RU.ZS,rural,JMP JMP_SANITATION_OPEN_DEFECATION 2024: 24.8
+Safely managed drinking water,10.8953836036255,2024,% of population,WDI,SH.H2O.SMDW.ZS,total,JMP JMP_DRINKING_WATER_SAFELY_MANAGED_DRINKING_WATER 2024: 10.9
+Population total,8819794.0,2025,,WDI,SP.POP.TOTL,total,
+Urban population share,45.9267781356681,2025,% of total population,WDI,SP.URB.TOTL.IN.ZS,total,
+Population growth,2.03619305233604,2025,annual %,WDI,SP.POP.GROW,total,
+Population 0-14 share,37.6507206404141,2025,% of total population,WDI,SP.POP.0014.TO.ZS,age 0-14,
+Poverty headcount national line,56.8,2018,% of population,WDI,SI.POV.NAHC,total,SLIHS-2018 report SLIHS_POV_TOTAL 2018: 56.8
+Poverty headcount urban (national line),34.8,2018,% of population,SLIHS-2018 report,SLIHS_POV_TOTAL,urban,
+Poverty headcount rural (national line),73.9,2018,% of population,SLIHS-2018 report,SLIHS_POV_TOTAL,rural,
+Extreme (food) poverty headcount,12.9,2018,% of population,SLIHS-2018 report,SLIHS_POV_EXTREME,total,
+Poverty headcount international line,41.5,2018,% of population,WDI,SI.POV.DDAY,total,
+Gini index,35.7,2018,,WDI,SI.POV.GINI,total,
+Public education expenditure % GDP,2.62455277942046,2023,% of GDP,WDI,SE.XPD.TOTL.GD.ZS,total,UIS XGDP.FSGOV 2025: 2.191
+Public education expenditure % govt expenditure,20.5463745658918,2025,% of government expenditure,WDI,SE.XPD.TOTL.GB.ZS,total,UIS XGOVEXP.IMF 2025: 20.55
+Current health expenditure % GDP,4.71883011,2023,% of GDP,WDI,SH.XPD.CHEX.GD.ZS,total,WHO-GHO GHED_CHEGDP_SHA2011 2023: 4.719
+Govt health expenditure % GDP,0.78892416,2023,% of GDP,WDI,SH.XPD.GHED.GD.ZS,total,
+Labour force participation rate 15+,53.372,2025,modeled ILO estimate,WDI,SL.TLF.CACT.ZS,total,
+Unemployment rate (ILO modelled),3.15,2025,modeled ILO estimate,WDI,SL.UEM.TOTL.ZS,total,
+Employment share agriculture,44.4935124877838,2025,modeled ILO estimate,WDI,SL.AGR.EMPL.ZS,total,
+Employment share industry,11.4695388416971,2025,modeled ILO estimate,WDI,SL.IND.EMPL.ZS,total,
+Employment share services,44.0369486705191,2025,modeled ILO estimate,WDI,SL.SRV.EMPL.ZS,total,
+Population age 0-4 (total),1180556.0,2025,persons,WDI,SP.POP.0004.FE+MA,"female 584,610; male 595,946",
+Population age 5-9 (total),1099123.0,2025,persons,WDI,SP.POP.0509.FE+MA,"female 545,574; male 553,549",
+Population age 10-14 (total),1041037.0,2025,persons,WDI,SP.POP.1014.FE+MA,"female 517,694; male 523,343",
+Population age 15-19 (total),961279.0,2025,persons,WDI,SP.POP.1519.FE+MA,"female 477,787; male 483,492",
+Population age 20-24 (total),856679.0,2025,persons,WDI,SP.POP.2024.FE+MA,"female 425,720; male 430,959",
+Population age 25-29 (total),743148.0,2025,persons,WDI,SP.POP.2529.FE+MA,"female 371,129; male 372,019",
+Population age 30-34 (total),625155.0,2025,persons,WDI,SP.POP.3034.FE+MA,"female 312,290; male 312,865",
+Population age 35-39 (total),526266.0,2025,persons,WDI,SP.POP.3539.FE+MA,"female 262,476; male 263,790",
+Population age 40-44 (total),438244.0,2025,persons,WDI,SP.POP.4044.FE+MA,"female 219,047; male 219,197",
+Population age 45-49 (total),359464.0,2025,persons,WDI,SP.POP.4549.FE+MA,"female 181,364; male 178,100",
+Population age 50-54 (total),290219.0,2025,persons,WDI,SP.POP.5054.FE+MA,"female 148,140; male 142,079",
+Population age 55-59 (total),231255.0,2025,persons,WDI,SP.POP.5559.FE+MA,"female 119,762; male 111,493",
+Population age 60-64 (total),177758.0,2025,persons,WDI,SP.POP.6064.FE+MA,"female 93,868; male 83,890",
+Population age 65-69 (total),126762.0,2025,persons,WDI,SP.POP.6569.FE+MA,"female 68,670; male 58,092",
+Population age 70-74 (total),82134.0,2025,persons,WDI,SP.POP.7074.FE+MA,"female 45,787; male 36,347",
+Population age 75-79 (total),47653.0,2025,persons,WDI,SP.POP.7579.FE+MA,"female 27,218; male 20,435",
+Population age 80+ (total),33062.0,2025,persons,WDI,SP.POP.80UP.FE+MA,"female 19,636; male 13,426",
+"Labour force share, education: less than basic",64.06467719194224,2018,% of labour force 15+,ILOSTAT,EAP_TEAP_SEX_AGE_EDU_NB_A,"2,089.7 of 3,261.8 thousand",
+"Labour force share, education: basic",23.685640960709108,2018,% of labour force 15+,ILOSTAT,EAP_TEAP_SEX_AGE_EDU_NB_A,"772.6 of 3,261.8 thousand",
+"Labour force share, education: intermediate",10.729263207205593,2018,% of labour force 15+,ILOSTAT,EAP_TEAP_SEX_AGE_EDU_NB_A,"350.0 of 3,261.8 thousand",
+"Labour force share, education: advanced",1.4747076689888003,2018,% of labour force 15+,ILOSTAT,EAP_TEAP_SEX_AGE_EDU_NB_A,"48.1 of 3,261.8 thousand",
+"Labour force share, education: level not stated",0.045710971154261815,2018,% of labour force 15+,ILOSTAT,EAP_TEAP_SEX_AGE_EDU_NB_A,"1.5 of 3,261.8 thousand",

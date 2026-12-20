@@ -1,0 +1,5 @@
+SDGSIM micro database - Nigeria, NLSS 2018/19 consumption aggregate (households tier; 2026-12-07T12:28:13.041)
+households 22110; poverty line 137429.1 reproduces the survey headcount on the welfare measure
+poverty headcount at the poverty line: 40.53% (rural 52.35%, urban 18.97%)
+households 22110, population represented 210.21 million
+budget shares (weighted): food 57.2%, hlthedu 12.2%, housing 8.4%, durables 3.9%, other 18.2%

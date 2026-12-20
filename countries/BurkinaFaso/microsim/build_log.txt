@@ -1,0 +1,12 @@
+SDGSIM micro database - BurkinaFaso, EHCVM 2018/19 (2026-12-07T12:28:01.216)
+households 7010, resident persons 45405
+Mincer regression: 2248 wage earners with a reported wage, R2 = 0.433, sigma = 0.801
+wage employees: 2504 (wage imputed for 256)
+income composition (weighted): wage_inc 22.1%, farm_inc 35.0%, se_inc 24.0%, other_inc 18.9%
+working-age persons by labour type x occupation (weighted, '000; 1 wage, 2 self-employed, 3 farmer, 4 not working):
+  f-labn: 1: 484  2: 1208  3: 5173  4: 851
+  f-labs: 1: 367  2: 257  3: 532  4: 742
+  f-labt: 1: 178  2: 26  3: 8  4: 101
+poverty headcount at the poverty line: 41.37% (rural 51.12%, urban 13.15%)
+households 7010, population represented 20.24 million
+budget shares (weighted): food 47.2%, hlthedu 6.8%, housing 13.2%, durables 9.1%, other 23.7%

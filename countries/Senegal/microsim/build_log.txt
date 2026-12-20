@@ -1,0 +1,12 @@
+SDGSIM micro database - Senegal, EHCVM 2018/19 (2026-12-07T12:27:59.303)
+households 7156, resident persons 66109
+Mincer regression: 4452 wage earners with a reported wage, R2 = 0.381, sigma = 0.773
+wage employees: 5350 (wage imputed for 898)
+income composition (weighted): wage_inc 25.0%, farm_inc 13.1%, se_inc 37.7%, other_inc 24.2%
+working-age persons by labour type x occupation (weighted, '000; 1 wage, 2 self-employed, 3 farmer, 4 not working):
+  f-labn: 1: 933  2: 1666  3: 1022  4: 2283
+  f-labs: 1: 349  2: 256  3: 97  4: 1270
+  f-labt: 1: 225  2: 34  3: 5  4: 183
+poverty headcount at the poverty line: 37.78% (rural 53.57%, urban 19.84%)
+households 7156, population represented 15.97 million
+budget shares (weighted): food 47.7%, hlthedu 5.7%, housing 17.2%, durables 9.3%, other 20.1%

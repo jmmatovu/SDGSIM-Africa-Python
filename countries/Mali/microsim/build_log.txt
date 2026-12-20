@@ -1,0 +1,12 @@
+SDGSIM micro database - Mali, EHCVM 2018/19 (2026-12-07T12:27:54.819)
+households 6602, resident persons 46014
+Mincer regression: 1678 wage earners with a reported wage, R2 = 0.424, sigma = 0.857
+wage employees: 2611 (wage imputed for 933)
+income composition (weighted): wage_inc 17.5%, farm_inc 30.5%, se_inc 27.7%, other_inc 24.4%
+working-age persons by labour type x occupation (weighted, '000; 1 wage, 2 self-employed, 3 farmer, 4 not working):
+  f-labn: 1: 574  2: 1111  3: 2829  4: 2792
+  f-labs: 1: 334  2: 263  3: 250  4: 960
+  f-labt: 1: 169  2: 36  3: 9  4: 140
+poverty headcount at the poverty line: 42.12% (rural 50.52%, urban 18.21%)
+households 6602, population represented 19.70 million
+budget shares (weighted): food 54.7%, hlthedu 5.4%, housing 13.1%, durables 5.6%, other 21.1%

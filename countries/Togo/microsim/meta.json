@@ -1,0 +1,17 @@
+{
+    "survey": "EHCVM 2018/19",
+    "currency": "XOF",
+    "tier": "persons",
+    "mincer_sigma": 0.9102580663904034,
+    "notes": [
+        "Persons tier: EHCVM 2018/19 harmonised files (ehcvm_welfare, ehcvm_conso, ehcvm_individu); poverty line zref (national); occupation from activity status (7 days / 12 months), socio-professional category (csp 1-6 = wage employee) and branch (agriculture/livestock/fishing = farmer); wages = annual main-job wage (salaire).",
+        "SDGSIM micro database - Togo, EHCVM 2018/19 (2026-12-07T12:27:57.889)",
+        "households 6171, resident persons 27398",
+        "Mincer regression: 1292 wage earners with a reported wage, R2 = 0.279, sigma = 0.910"
+    ],
+    "built": "2026-12-07T12:27:59.303",
+    "headcount": 45.527182728679186,
+    "welfare_unit": "FCFA per person per year (spatially and temporally deflated, pcexp)",
+    "mincer_r2": 0.27941160966999934,
+    "survey_year": 2018
+}

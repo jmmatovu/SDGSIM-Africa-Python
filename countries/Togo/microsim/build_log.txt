@@ -1,0 +1,12 @@
+SDGSIM micro database - Togo, EHCVM 2018/19 (2026-12-07T12:27:57.889)
+households 6171, resident persons 27398
+Mincer regression: 1292 wage earners with a reported wage, R2 = 0.279, sigma = 0.910
+wage employees: 1407 (wage imputed for 115)
+income composition (weighted): wage_inc 15.5%, farm_inc 18.0%, se_inc 41.5%, other_inc 25.1%
+working-age persons by labour type x occupation (weighted, '000; 1 wage, 2 self-employed, 3 farmer, 4 not working):
+  f-labn: 1: 123  2: 760  3: 881  4: 410
+  f-labs: 1: 263  2: 499  3: 263  4: 571
+  f-labt: 1: 125  2: 54  3: 5  4: 100
+poverty headcount at the poverty line: 45.53% (rural 58.75%, urban 26.52%)
+households 6171, population represented 7.64 million
+budget shares (weighted): food 46.5%, hlthedu 8.4%, housing 12.8%, durables 5.6%, other 26.6%

@@ -1,0 +1,17 @@
+{
+    "survey": "EHCVM 2018/19",
+    "currency": "XOF",
+    "tier": "persons",
+    "mincer_sigma": 0.7712708886180658,
+    "notes": [
+        "Persons tier: EHCVM 2018/19 harmonised files (ehcvm_welfare, ehcvm_conso, ehcvm_individu); poverty line zref (national); occupation from activity status (7 days / 12 months), socio-professional category (csp 1-6 = wage employee) and branch (agriculture/livestock/fishing = farmer); wages = annual main-job wage (salaire).",
+        "SDGSIM micro database - Niger, EHCVM 2018/19 (2026-12-07T12:28:03.172)",
+        "households 6024, resident persons 35213",
+        "Mincer regression: 1305 wage earners with a reported wage, R2 = 0.484, sigma = 0.771"
+    ],
+    "built": "2026-12-07T12:28:04.150",
+    "headcount": 40.825196931552554,
+    "welfare_unit": "FCFA per person per year (spatially and temporally deflated, pcexp)",
+    "mincer_r2": 0.4836801232321377,
+    "survey_year": 2018
+}

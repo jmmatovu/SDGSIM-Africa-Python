@@ -1,0 +1,11 @@
+area,group,budget_share,elasticity_raw,elasticity
+rural,food,0.5827,0.9276,0.9276
+rural,hlthedu,0.0863,1.5938,1.5938
+rural,housing,0.0318,0.7623,0.7623
+rural,durables,0.0132,1.4672,1.4672
+rural,other,0.286,0.9733,0.9733
+urban,food,0.4696,0.7408,0.7408
+urban,hlthedu,0.1039,1.3742,1.3742
+urban,housing,0.0836,1.2682,1.2682
+urban,durables,0.0303,1.5492,1.5492
+urban,other,0.3126,1.1402,1.1402

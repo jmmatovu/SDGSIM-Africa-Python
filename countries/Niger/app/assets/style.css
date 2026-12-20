@@ -1,0 +1,29 @@
+body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+.header { display: flex; align-items: center; gap: 18px; background: #1F4E78; color: white; padding: 8px 16px; flex-wrap: wrap; }
+.brand { font-size: 20px; font-weight: 600; }
+.brand-sub { font-size: 13px; color: #9fd6d6; }
+.nav { display: flex; gap: 4px; flex-wrap: wrap; flex: 1; }
+.nav-link { color: white; text-decoration: none; padding: 6px 10px; border-radius: 4px; font-size: 14px; }
+.nav-link:hover { background: #009696; }
+.country-pick { display: flex; align-items: center; gap: 6px; color: white; }
+.country-pick .Select-control, .country-pick .Select-value-label { color: #222 !important; }
+.page { padding: 14px 18px; }
+.card { background: white; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,.12); padding: 12px 16px; margin-bottom: 14px; }
+.card-title { margin: 0 0 10px 0; color: #1F4E78; font-size: 17px; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 8px 0; }
+.btn { background: #009696; color: white; border: 0; border-radius: 4px; padding: 7px 14px; margin: 4px 6px 4px 0; cursor: pointer; font-size: 13px; }
+.btn:hover { background: #007a7a; }
+.btn-grey { background: #7f7f7f; } .btn-red { background: #C00000; }
+.msg { margin: 8px 0; color: #1F4E78; font-size: 13px; }
+.help { margin: 6px 0; color: #595959; font-size: 12px; }
+.log { background: #1e1e1e; color: #d4d4d4; padding: 8px; max-height: 420px; overflow: auto; font-size: 12px; white-space: pre-wrap; }
+.bar { background: #e0e0e0; border-radius: 4px; height: 18px; overflow: hidden; }
+.bar-fill { background: #009696; height: 18px; width: 0%; transition: width .5s; }
+.kpis { display: flex; gap: 12px; flex-wrap: wrap; margin: 10px 0; }
+.kpi { background: white; border-left: 4px solid #C05000; border-radius: 4px; padding: 8px 12px; min-width: 220px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+.kpi-label { font-size: 12px; color: #595959; } .kpi-value { font-size: 18px; color: #1F4E78; font-weight: 600; }
+.kpi-sub { font-size: 11px; color: #333; }
+.grid { display: flex; flex-wrap: wrap; gap: 12px; } .half { flex: 1 1 45%; min-width: 420px; }
+.checks label { margin-right: 14px; font-size: 13px; }
+.flash { padding: 0 18px; }
+.country-pick .dash-dropdown, .country-pick .dash-dropdown * { color: #222; }

@@ -1,0 +1,17 @@
+{
+    "survey": "EHCVM 2018/19",
+    "currency": "XOF",
+    "tier": "persons",
+    "mincer_sigma": 0.7733749892498486,
+    "notes": [
+        "Persons tier: EHCVM 2018/19 harmonised files (ehcvm_welfare, ehcvm_conso, ehcvm_individu); poverty line zref (national); occupation from activity status (7 days / 12 months), socio-professional category (csp 1-6 = wage employee) and branch (agriculture/livestock/fishing = farmer); wages = annual main-job wage (salaire).",
+        "SDGSIM micro database - Senegal, EHCVM 2018/19 (2026-12-07T12:27:59.303)",
+        "households 7156, resident persons 66109",
+        "Mincer regression: 4452 wage earners with a reported wage, R2 = 0.381, sigma = 0.773"
+    ],
+    "built": "2026-12-07T12:28:01.214",
+    "headcount": 37.77714086858253,
+    "welfare_unit": "FCFA per person per year (spatially and temporally deflated, pcexp)",
+    "mincer_r2": 0.380722184063332,
+    "survey_year": 2018
+}

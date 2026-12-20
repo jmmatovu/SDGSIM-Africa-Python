@@ -1,0 +1,5 @@
+SDGSIM micro database - Ethiopia, ESS Wave 4 2018/19 consumption aggregate (households tier; 2026-12-07T12:28:12.539)
+households 6770; poverty line 8150.9 reproduces the survey headcount on the welfare measure
+poverty headcount at the poverty line: 43.05% (rural 51.87%, urban 18.47%)
+households 6770, population represented 89.96 million
+budget shares (weighted): food 76.7%, hlthedu 3.8%, housing 7.5%, durables 0.9%, other 11.1%

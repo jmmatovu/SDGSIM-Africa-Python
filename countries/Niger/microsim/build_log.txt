@@ -1,0 +1,12 @@
+SDGSIM micro database - Niger, EHCVM 2018/19 (2026-12-07T12:28:03.172)
+households 6024, resident persons 35213
+Mincer regression: 1305 wage earners with a reported wage, R2 = 0.484, sigma = 0.771
+wage employees: 1428 (wage imputed for 123)
+income composition (weighted): wage_inc 13.0%, farm_inc 43.5%, se_inc 22.1%, other_inc 21.5%
+working-age persons by labour type x occupation (weighted, '000; 1 wage, 2 self-employed, 3 farmer, 4 not working):
+  f-labn: 1: 361  2: 1126  3: 4901  4: 1635
+  f-labs: 1: 197  2: 147  3: 410  4: 537
+  f-labt: 1: 77  2: 9  3: 4  4: 48
+poverty headcount at the poverty line: 40.83% (rural 46.76%, urban 11.79%)
+households 6024, population represented 21.88 million
+budget shares (weighted): food 59.0%, hlthedu 4.4%, housing 15.9%, durables 4.4%, other 16.3%

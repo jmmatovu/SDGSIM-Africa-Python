@@ -1,0 +1,17 @@
+{
+    "survey": "EHCVM 2018/19",
+    "currency": "XOF",
+    "tier": "persons",
+    "mincer_sigma": 0.8565178656230761,
+    "notes": [
+        "Persons tier: EHCVM 2018/19 harmonised files (ehcvm_welfare, ehcvm_conso, ehcvm_individu); poverty line zref (national); occupation from activity status (7 days / 12 months), socio-professional category (csp 1-6 = wage employee) and branch (agriculture/livestock/fishing = farmer); wages = annual main-job wage (salaire).",
+        "SDGSIM micro database - Mali, EHCVM 2018/19 (2026-12-07T12:27:54.819)",
+        "households 6602, resident persons 46014",
+        "Mincer regression: 1678 wage earners with a reported wage, R2 = 0.424, sigma = 0.857"
+    ],
+    "built": "2026-12-07T12:27:56.403",
+    "headcount": 42.11629246525934,
+    "welfare_unit": "FCFA per person per year (spatially and temporally deflated, pcexp)",
+    "mincer_r2": 0.4242108541280334,
+    "survey_year": 2018
+}

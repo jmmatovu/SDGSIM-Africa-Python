@@ -1,0 +1,31 @@
+Tanzania SDGSIM dataset (base year 2017) - build log
+
+GTAP 11b SAM tza: GDP at market prices 53099 US$ million (2017), 739 cells
+government education split from WDI SE.XPD.PRIM/SECO/TERT.ZS: edupg 0.553, edusg 0.206, edutg 0.241
+split admn: government share of output 0.983
+split educ: government share of output 0.873
+split heal: government share of output 0.941
+tax revenue GTAP 13.7% of GDP; WDI GC.TAX.TOTL.GD.ZS 2017 11.8%
+households: rural population share 0.677 (WDI 2017); urban/rural per-capita consumption 2.58 (survey NPS Wave 4 2014/15 2014); rural share of consumption 0.448
+h-rur: income 21221, consumption 14701, savings 6169 (29.1% of income)
+h-urb: income 27506, consumption 18106, savings 7996 (29.1% of income)
+SDGSIM SAM: 102 accounts, 1202 cells, max imbalance 0.000000
+SDG u5mr: base 49.8 (2017), goal 24.9 (illustrative)
+SDG matmr: base 345.0 (2017), goal 172.5 (illustrative)
+SDG watar: base 53.8 (2017), goal 76.9 (illustrative)
+SDG sanar: base 26.8 (2017), goal 63.4 (illustrative)
+
+ASSUMPTIONS (shown in red in the workbooks)
+- Sectors: a-petr dropped (value added below 0.05% of GDP in GTAP); its supply is imported
+- Government services by function: public administration (GTAP osg) bought by government split into transport 0.10, water 0.03, agriculture 0.05, energy 0.04 and other government 0.78 (no functional budget data)
+- Government services: government education services raised from 1.5% to 2.2% of GDP (half of WDI SE.XPD.TOTL.GD.ZS 2017 4.4%), moved from other government services (GTAP books part of public education spending under public administration)
+- Labour: a-ogas has (almost) no labour payments in GTAP: labour set to 5% of value added
+- Labour: a-omin has (almost) no labour payments in GTAP: labour set to 5% of value added
+- Capital: a-edung has (almost) no capital payments in GTAP: capital set to 5% of value added
+- Capital: a-healthng has (almost) no capital payments in GTAP: capital set to 5% of value added
+- Labour by education: GTAP skilled labour split into f-labs (secondary) and f-labt (tertiary): tertiary share 0.55 in government, education, health, finance, communication and business services, 0.30 elsewhere; GTAP unskilled labour = f-labn (no or primary education)
+- Transfers: remittances = WDI BX.TRF.PWKR.CD.DT 2017 (403 US$ mn); budget grants = 30% of net ODA (WDI DT.ODA.ODAT.CD 2017) = 776; government transfers to households = 1% of GDP (531) - illustrative
+- Rural / urban households: factor income shares of rural households: land 0.90, unskilled labour 0.74, secondary labour 0.25, tertiary labour 0.10, capital 0.15 (capital share solved so that both groups save the same share of income); remittances 40% rural; direct taxes 20% rural
+- Government investment: public investment = 25% of total investment (4889 US$ mn, 9.2% of GDP), financed by government savings 2833, foreign project loans 1023 and domestic borrowing 1033
+- Public investment by function: shares: inftrns 0.38, infenr 0.14, infwat 0.07, infagr 0.06, healthg 0.07, edupg 0.06, edusg 0.05, edutg 0.03, ogov 0.14 (typical African public investment programmes; replace with the country's capital budget)
+- Labour by education: employment by type from GTAP wage bills with relative wages 1 / 2.5 / 5 (none-primary / secondary / tertiary) and the WDI labour force 26154 thousand; unemployment rates from WDI SL.UEM.TOTL.ZS 1.9% scaled 0.8 / 1.3 / 1.1 by type

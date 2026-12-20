@@ -1,0 +1,17 @@
+{
+    "survey": "EHCVM 2018/19",
+    "currency": "XOF",
+    "tier": "persons",
+    "mincer_sigma": 0.8005920011325649,
+    "notes": [
+        "Persons tier: EHCVM 2018/19 harmonised files (ehcvm_welfare, ehcvm_conso, ehcvm_individu); poverty line zref (national); occupation from activity status (7 days / 12 months), socio-professional category (csp 1-6 = wage employee) and branch (agriculture/livestock/fishing = farmer); wages = annual main-job wage (salaire).",
+        "SDGSIM micro database - BurkinaFaso, EHCVM 2018/19 (2026-12-07T12:28:01.216)",
+        "households 7010, resident persons 45405",
+        "Mincer regression: 2248 wage earners with a reported wage, R2 = 0.433, sigma = 0.801"
+    ],
+    "built": "2026-12-07T12:28:03.172",
+    "headcount": 41.37277106136397,
+    "welfare_unit": "FCFA per person per year (spatially and temporally deflated, pcexp)",
+    "mincer_r2": 0.43314609019705774,
+    "survey_year": 2018
+}

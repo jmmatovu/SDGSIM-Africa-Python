@@ -1,0 +1,14 @@
+{
+    "survey": "IHS4 2016/17",
+    "tier": "households",
+    "notes": [
+        "Households tier: IHS4 2016/17 consumption aggregate and budget shares (builder/surveys.jl); no person-level labour data, so incomes follow the CGE per-capita income of rural / urban households (no occupational choice).",
+        "SDGSIM micro database - Malawi, IHS4 2016/17 consumption aggregate (households tier; 2026-12-07T12:28:13.500)",
+        "households 12447; poverty line 137420.8 reproduces the survey headcount on the welfare measure",
+        "poverty headcount at the poverty line: 51.53% (rural 59.45%, urban 17.69%)"
+    ],
+    "built": "2026-12-07T12:28:13.541",
+    "headcount": 51.53120200487595,
+    "welfare_unit": "local currency per person per year (survey welfare measure)",
+    "survey_year": 2016
+}

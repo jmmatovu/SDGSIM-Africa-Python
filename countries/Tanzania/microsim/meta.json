@@ -1,0 +1,14 @@
+{
+    "survey": "NPS Wave 4 2014/15",
+    "tier": "households",
+    "notes": [
+        "Households tier: NPS Wave 4 2014/15 consumption aggregate and budget shares (builder/surveys.jl); no person-level labour data, so incomes follow the CGE per-capita income of rural / urban households (no occupational choice).",
+        "SDGSIM micro database - Tanzania, NPS Wave 4 2014/15 consumption aggregate (households tier; 2026-12-07T12:28:10.198)",
+        "households 3352; poverty line 33307.4 reproduces the survey headcount on the welfare measure",
+        "poverty headcount at the poverty line: 23.56% (rural 30.77%, urban 6.25%)"
+    ],
+    "built": "2026-12-07T12:28:10.740",
+    "headcount": 23.557106489940224,
+    "welfare_unit": "local currency per person per year (survey welfare measure)",
+    "survey_year": 2014
+}
